@@ -1,0 +1,649 @@
+<!DOCTYPE html>
+<html lang="ko" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2026 한화손해보험 수원지역단 직무설명회</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/pretendard@1.3.8/dist/web/variable/pretendardvariable.css" rel="stylesheet" type="text/css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Pretendard Variable"', 'Pretendard', '-apple-system', 'BlinkMacSystemFont', 'system-ui', 'Roboto', '"Helvetica Neue"', '"Segoe UI"', '"Apple SD Gothic Neo"', '"Noto Sans KR"', '"Malgun Gothic"', 'sans-serif'],
+                    },
+                    colors: {
+                        hanwha: {
+                            orange: '#F37021',
+                            dark: '#1a1a1a',
+                            gray: '#f4f4f4'
+                        }
+                    },
+                    animation: {
+                        'fade-in-up': 'fadeInUp 0.8s ease-out forwards',
+                        'pulse-slow': 'pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+                        'float': 'float 3s ease-in-out infinite',
+                    },
+                    keyframes: {
+                        fadeInUp: {
+                            '0%': { opacity: '0', transform: 'translateY(20px)' },
+                            '100%': { opacity: '1', transform: 'translateY(0)' },
+                        },
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0)' },
+                            '50%': { transform: 'translateY(-10px)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .hero-bg {
+            /* Changed background to a brighter, seminar-appropriate image */
+            background: linear-gradient(135deg, rgba(15, 23, 42, 0.85) 0%, rgba(15, 23, 42, 0.7) 100%), url('https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=1920&q=80');
+            background-size: cover;
+            background-position: center;
+        }
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        /* Hide scrollbar for clean look */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #f1f1f1; 
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #F37021; 
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #d65c15; 
+        }
+    </style>
+</head>
+<body class="font-sans text-gray-800 bg-white antialiased">
+
+    <nav class="fixed w-full z-50 transition-all duration-300 bg-white shadow-md" id="navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex-shrink-0 flex items-center">
+                    <a href="#" class="flex items-center gap-2">
+                        <div class="w-8 h-8 bg-hanwha-orange rounded-full flex items-center justify-center text-white font-bold text-xl">H</div>
+                        <span class="font-bold text-xl tracking-tight text-hanwha-dark">한화손해보험</span>
+                    </a>
+                </div>
+                <div class="hidden md:flex space-x-8 items-center">
+                    <a href="#about" class="text-gray-600 hover:text-hanwha-orange font-medium transition">행사안내</a>
+                    <a href="#quota" class="text-gray-600 hover:text-hanwha-orange font-medium transition">참석인원</a>
+                    <a href="#event" class="text-gray-600 hover:text-hanwha-orange font-medium transition">추첨이벤트</a>
+                    <a href="#apply" class="bg-hanwha-orange text-white px-6 py-2.5 rounded-full font-bold hover:bg-orange-600 transition shadow-lg hover:shadow-xl transform hover:-translate-y-0.5">참가신청</a>
+                </div>
+                <!-- Mobile menu button -->
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-gray-600 hover:text-hanwha-orange focus:outline-none">
+                        <i class="fas fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-100 absolute w-full shadow-xl">
+            <div class="px-4 pt-2 pb-6 space-y-2">
+                <a href="#about" class="block px-3 py-3 rounded-md text-base font-medium text-gray-700 hover:text-hanwha-orange hover:bg-orange-50">행사안내</a>
+                <a href="#quota" class="block px-3 py-3 rounded-md text-base font-medium text-gray-700 hover:text-hanwha-orange hover:bg-orange-50">참석인원</a>
+                <a href="#event" class="block px-3 py-3 rounded-md text-base font-medium text-gray-700 hover:text-hanwha-orange hover:bg-orange-50">추첨이벤트</a>
+                <a href="#apply" class="block px-3 py-3 mt-4 text-center rounded-md text-base font-bold text-white bg-hanwha-orange hover:bg-orange-600">참가신청하기</a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="relative pt-20 hero-bg min-h-screen flex items-center overflow-hidden">
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24 md:py-32 flex flex-col md:flex-row items-center z-10 w-full">
+            <div class="w-full md:w-2/3 text-white pr-0 md:pr-12 opacity-0 animate-fade-in-up">
+                <div class="inline-flex items-center gap-2 py-1.5 px-4 rounded-full bg-hanwha-orange text-white font-bold text-sm mb-6 shadow-lg border border-orange-400">
+                    <i class="fas fa-trophy text-yellow-300"></i>
+                    챔피언 수원지역단 직무설명회
+                </div>
+                <h1 class="text-5xl md:text-7xl font-black leading-tight mb-6 tracking-tight">
+                    N잡러시대..<br>
+                    <span class="text-transparent bg-clip-text bg-gradient-to-r from-hanwha-orange to-yellow-400">나에게 맞는 직업은?</span>
+                </h1>
+                <p class="text-xl md:text-2xl text-gray-200 mb-10 leading-relaxed max-w-2xl font-medium">
+                    동탄지점 <strong class="text-white border-b-2 border-hanwha-orange pb-1">김태학 지점장</strong> 초청 강연
+                </p>
+                
+                <div class="flex flex-col sm:flex-row gap-4 mb-12">
+                    <div class="glass-panel p-5 rounded-2xl flex items-center gap-5 transform transition hover:scale-105">
+                        <div class="w-14 h-14 rounded-full bg-hanwha-orange/20 flex items-center justify-center text-hanwha-orange border border-hanwha-orange/30">
+                            <i class="far fa-calendar-check text-2xl"></i>
+                        </div>
+                        <div>
+                            <p class="text-sm text-gray-300 font-medium mb-0.5">일시</p>
+                            <p class="font-bold text-lg text-white">2026. 07. 06 (월) 11:00</p>
+                        </div>
+                    </div>
+                    <div class="glass-panel p-5 rounded-2xl flex items-center gap-5 transform transition hover:scale-105">
+                        <div class="w-14 h-14 rounded-full bg-hanwha-orange/20 flex items-center justify-center text-hanwha-orange border border-hanwha-orange/30">
+                            <i class="fas fa-map-marker-alt text-2xl"></i>
+                        </div>
+                        <div>
+                            <p class="text-sm text-gray-300 font-medium mb-0.5">장소</p>
+                            <p class="font-bold text-lg text-white leading-tight">포포인츠 바이 쉐라톤 수원 16층</p>
+                            <p class="text-xs text-gray-400 mt-1">수원시 팔달구 효원로 307번길 27</p>
+                        </div>
+                    </div>
+                </div>
+
+                <a href="#apply" class="inline-flex items-center justify-center gap-3 bg-hanwha-orange text-white px-8 py-4 rounded-full font-bold text-lg hover:bg-orange-600 transition shadow-[0_0_20px_rgba(243,112,33,0.4)] hover:shadow-[0_0_30px_rgba(243,112,33,0.6)] group">
+                    직무설명회 참가신청
+                    <i class="fas fa-arrow-right transform group-hover:translate-x-1 transition"></i>
+                </a>
+            </div>
+            
+            <div class="w-full md:w-1/3 mt-16 md:mt-0 opacity-0 animate-fade-in-up" style="animation-delay: 0.3s;">
+                <div class="glass-panel rounded-3xl p-8 text-center border-t-4 border-t-hanwha-orange relative overflow-hidden shadow-2xl">
+                    <div class="absolute top-0 right-0 w-32 h-32 bg-hanwha-orange rounded-full blur-3xl opacity-20 animate-pulse-slow"></div>
+                    <h3 class="text-xl font-bold text-white mb-2">설명회 시작까지</h3>
+                    <p class="text-gray-400 text-sm mb-6">2026년 7월 6일 오전 11:00</p>
+                    
+                    <div class="flex justify-center gap-2 md:gap-3" id="countdown">
+                        <!-- Countdown items will be injected by JS -->
+                    </div>
+                    
+                    <div class="mt-8 pt-6 border-t border-white/10 bg-white/5 rounded-xl p-4">
+                        <p class="text-sm text-white font-medium flex items-center justify-center gap-2">
+                            <i class="fas fa-exclamation-triangle text-yellow-400"></i>
+                            지점장 사전 OT 필수!
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 z-10 animate-bounce">
+            <a href="#about" class="w-12 h-12 rounded-full bg-white/10 flex items-center justify-center text-white hover:bg-white/20 transition backdrop-blur-sm border border-white/20">
+                <i class="fas fa-chevron-down text-xl"></i>
+            </a>
+        </div>
+    </section>
+
+    <section id="about" class="py-24 bg-hanwha-gray relative overflow-hidden">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-hanwha-orange font-bold tracking-wider text-sm mb-2">SPECIAL LECTURE</h2>
+                <h3 class="text-3xl md:text-4xl font-extrabold text-gray-900">초청 강연 안내</h3>
+                <div class="w-24 h-1 bg-hanwha-orange mx-auto mt-6 rounded-full"></div>
+            </div>
+            
+            <div class="bg-white rounded-3xl p-8 md:p-12 shadow-xl relative overflow-hidden border border-gray-100">
+                <div class="absolute top-0 right-0 w-64 h-64 bg-orange-50 rounded-bl-full z-0 opacity-50"></div>
+                
+                <div class="relative z-10 flex flex-col md:flex-row gap-12 items-center">
+                    <div class="w-full md:w-1/3 flex justify-center">
+                        <div class="w-56 h-56 rounded-full bg-gradient-to-br from-gray-100 to-gray-200 border-8 border-white shadow-2xl overflow-hidden flex items-center justify-center relative">
+                            <i class="fas fa-user-tie text-7xl text-gray-400 mb-4"></i>
+                            <div class="absolute bottom-6 bg-hanwha-dark text-white text-sm font-bold py-1 px-4 rounded-full">강사</div>
+                        </div>
+                    </div>
+                    <div class="w-full md:w-2/3 space-y-8">
+                        <div>
+                            <div class="inline-flex items-center gap-2 text-sm font-bold text-hanwha-orange bg-orange-50 px-4 py-1.5 rounded-full mb-4 border border-orange-100">
+                                <i class="fas fa-microphone-alt"></i> 강연 주제
+                            </div>
+                            <h4 class="text-3xl md:text-4xl font-black text-gray-900 leading-snug">"N잡러시대..<br>나에게 맞는 직업은?"</h4>
+                        </div>
+                        
+                        <div class="flex items-center gap-4 bg-gray-50 p-4 rounded-2xl w-max">
+                            <div class="w-12 h-12 bg-white rounded-full shadow-sm flex items-center justify-center text-gray-600">
+                                <i class="fas fa-id-badge text-xl"></i>
+                            </div>
+                            <div>
+                                <span class="text-xs font-bold text-gray-500 block mb-0.5">동탄지점</span>
+                                <p class="text-xl font-bold text-gray-800"><span class="text-hanwha-orange text-2xl">김태학</span> 지점장</p>
+                            </div>
+                        </div>
+                        
+                        <div class="bg-orange-50 p-5 rounded-2xl border border-orange-200 flex items-start gap-4">
+                            <div class="mt-1 w-8 h-8 bg-white rounded-full flex items-center justify-center shadow-sm flex-shrink-0">
+                                <i class="fas fa-info text-hanwha-orange font-bold"></i>
+                            </div>
+                            <div>
+                                <p class="font-bold text-gray-900 text-lg mb-1">대상 및 필수 확인 사항</p>
+                                <p class="text-gray-700 leading-relaxed">원활한 행사 진행을 위해 소속 지점의 지점장님과 <strong class="text-hanwha-orange bg-white px-1 rounded">사전 OT(오리엔테이션)가 필수</strong>로 진행되어야 참석이 가능합니다.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="quota" class="py-24 bg-white relative">
+        <!-- Decoration -->
+        <div class="absolute left-0 top-1/2 transform -translate-y-1/2 w-24 h-48 bg-blue-50 rounded-r-full opacity-50"></div>
+        
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center mb-16">
+                <h2 class="text-hanwha-orange font-bold tracking-wider text-sm mb-2">CAPACITY</h2>
+                <h3 class="text-3xl md:text-4xl font-extrabold text-gray-900">지점별 참석 인원</h3>
+                <div class="w-24 h-1 bg-hanwha-orange mx-auto mt-6 rounded-full"></div>
+                <p class="text-gray-500 mt-6 max-w-2xl mx-auto">행사장의 쾌적한 환경을 위해 지점별 최대 참석 인원을 제한하고 있습니다.<br>아래의 배정 인원을 반드시 확인해 주시기 바랍니다.</p>
+            </div>
+
+            <div class="bg-white rounded-3xl shadow-xl border border-gray-100 overflow-hidden">
+                <div class="bg-gray-50 p-6 border-b border-gray-200 flex justify-between items-center">
+                    <h4 class="font-bold text-gray-800 text-lg flex items-center gap-2">
+                        <i class="fas fa-users text-hanwha-orange"></i> 총 참석 가능 인원: 40명
+                    </h4>
+                </div>
+                <div class="overflow-x-auto">
+                    <table class="w-full text-center whitespace-nowrap">
+                        <thead>
+                            <tr class="bg-white text-gray-500 text-sm border-b-2 border-gray-100">
+                                <th class="py-5 px-4 font-medium w-1/5">구분</th>
+                                <th class="py-5 px-3 font-medium">수원</th>
+                                <th class="py-5 px-3 font-medium">인계</th>
+                                <th class="py-5 px-3 font-medium">효원</th>
+                                <th class="py-5 px-3 font-medium">송탄</th>
+                                <th class="py-5 px-3 font-medium">동탄</th>
+                                <th class="py-5 px-3 font-medium">오산</th>
+                                <th class="py-5 px-3 font-medium">광교</th>
+                                <th class="py-5 px-6 font-bold text-hanwha-orange">합계</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-gray-50">
+                            <tr class="hover:bg-orange-50/50 transition-colors">
+                                <td class="py-6 px-4 font-bold text-gray-800 bg-gray-50/50">최대 참석 인원</td>
+                                <td class="py-6 px-3 text-xl font-bold text-gray-700">6명</td>
+                                <td class="py-6 px-3 text-xl font-bold text-gray-700">6명</td>
+                                <td class="py-6 px-3 text-xl font-bold text-gray-700">6명</td>
+                                <td class="py-6 px-3 text-xl font-bold text-gray-700">4명</td>
+                                <td class="py-6 px-3 text-xl font-bold text-gray-700">6명</td>
+                                <td class="py-6 px-3 text-xl font-bold text-gray-700">4명</td>
+                                <td class="py-6 px-3 text-xl font-bold text-gray-700">8명</td>
+                                <td class="py-6 px-6 text-2xl font-black text-hanwha-orange bg-orange-50/30">40명</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="event" class="py-24 bg-gradient-to-b from-blue-50 to-white relative overflow-hidden">
+        <!-- Floating Elements -->
+        <div class="absolute top-20 left-10 text-blue-200 text-6xl opacity-50 animate-float"><i class="fas fa-gift"></i></div>
+        <div class="absolute bottom-20 right-10 text-yellow-200 text-6xl opacity-50 animate-float" style="animation-delay: 1.5s;"><i class="fas fa-star"></i></div>
+
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center mb-16">
+                <span class="inline-block py-1.5 px-5 rounded-full bg-blue-100 text-blue-600 font-bold text-sm mb-4 border border-blue-200 shadow-sm">LUCKY DRAW</span>
+                <h3 class="text-3xl md:text-5xl font-extrabold text-gray-900 mb-4 tracking-tight">참석자 추첨 이벤트</h3>
+                <p class="text-lg text-gray-600">설명회에 참석해주신 분들을 위해 푸짐하고 실용적인 경품을 준비했습니다.</p>
+                <div class="w-24 h-1 bg-blue-500 mx-auto mt-6 rounded-full"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-12">
+                <!-- 1st Prize (Spans 2 columns on large screens) -->
+                <div class="bg-white rounded-3xl p-8 shadow-2xl border-2 border-yellow-400 transform hover:-translate-y-2 transition-transform duration-300 relative overflow-hidden lg:col-span-2 flex flex-col sm:flex-row items-center gap-8 group">
+                    <div class="absolute top-0 left-0 bg-yellow-400 text-yellow-900 font-black py-2 px-6 rounded-br-2xl z-10 shadow-md text-lg">1위</div>
+                    <div class="w-full sm:w-2/5 h-48 bg-gradient-to-br from-yellow-50 to-yellow-100 rounded-2xl flex items-center justify-center p-4 relative overflow-hidden">
+                        <i class="fas fa-concierge-bell text-7xl text-yellow-500 group-hover:scale-110 transition-transform duration-300"></i>
+                        <div class="absolute inset-0 bg-yellow-400 opacity-0 group-hover:opacity-10 transition-opacity"></div>
+                    </div>
+                    <div class="w-full sm:w-3/5 text-center sm:text-left">
+                        <h4 class="text-3xl font-black text-gray-900 mb-3">쿠쿠 압력밥솥 <span class="text-lg font-bold text-gray-500 block sm:inline mt-1 sm:mt-0">(10인용)</span></h4>
+                        <p class="text-gray-600 font-medium bg-gray-50 py-2 px-4 rounded-lg inline-block">가족의 따뜻한 식사를 책임질 최고급 밥솥</p>
+                    </div>
+                </div>
+
+                <!-- 2nd Prize -->
+                <div class="bg-white rounded-3xl p-6 shadow-lg border border-gray-100 hover:border-gray-300 transform hover:-translate-y-1 transition-all duration-300 relative pt-14 group">
+                    <div class="absolute top-0 left-0 bg-gray-200 text-gray-700 font-bold py-1.5 px-5 rounded-br-2xl z-10 shadow-sm">2위</div>
+                    <div class="h-32 bg-gray-50 rounded-2xl flex items-center justify-center mb-6 overflow-hidden">
+                        <i class="fas fa-microwave text-6xl text-gray-400 group-hover:scale-110 transition-transform duration-300"></i>
+                    </div>
+                    <h4 class="text-xl font-bold text-center text-gray-900">삼성 전자레인지</h4>
+                </div>
+
+                <!-- 3rd Prize -->
+                <div class="bg-white rounded-3xl p-6 shadow-lg border border-gray-100 hover:border-gray-300 transform hover:-translate-y-1 transition-all duration-300 relative pt-14 group">
+                    <div class="absolute top-0 left-0 bg-orange-400 text-white font-bold py-1.5 px-5 rounded-br-2xl z-10 shadow-sm">3위</div>
+                    <div class="h-32 bg-orange-50 rounded-2xl flex items-center justify-center mb-6 overflow-hidden">
+                        <i class="fas fa-fire-burner text-6xl text-orange-400 group-hover:scale-110 transition-transform duration-300"></i>
+                    </div>
+                    <h4 class="text-xl font-bold text-center text-gray-900 mb-1">테팔 매직핸즈</h4>
+                    <p class="text-center text-sm font-bold text-orange-500">팬 4종 세트</p>
+                </div>
+
+                <!-- 4th Prize -->
+                <div class="bg-white rounded-3xl p-6 shadow-lg border border-gray-100 hover:border-gray-300 transform hover:-translate-y-1 transition-all duration-300 relative pt-14 group lg:col-start-2">
+                    <div class="absolute top-0 left-0 bg-blue-400 text-white font-bold py-1.5 px-5 rounded-br-2xl z-10 shadow-sm">4위</div>
+                    <div class="h-32 bg-blue-50 rounded-2xl flex items-center justify-center mb-6 overflow-hidden">
+                        <i class="fas fa-blender text-6xl text-blue-400 group-hover:scale-110 transition-transform duration-300"></i>
+                    </div>
+                    <h4 class="text-xl font-bold text-center text-gray-900">브라운 핸드블렌더</h4>
+                </div>
+
+                <!-- 5th Prize -->
+                <div class="bg-white rounded-3xl p-6 shadow-lg border border-gray-100 hover:border-gray-300 transform hover:-translate-y-1 transition-all duration-300 relative pt-14 group">
+                    <div class="absolute top-0 left-0 bg-green-400 text-white font-bold py-1.5 px-5 rounded-br-2xl z-10 shadow-sm">5위</div>
+                    <div class="h-32 bg-green-50 rounded-2xl flex items-center justify-center mb-6 overflow-hidden">
+                        <i class="fas fa-tooth text-6xl text-green-400 group-hover:scale-110 transition-transform duration-300"></i>
+                    </div>
+                    <h4 class="text-xl font-bold text-center text-gray-900 mb-1">아쿠아픽</h4>
+                    <p class="text-center text-sm font-bold text-green-500">구강세정기</p>
+                </div>
+            </div>
+            
+            <!-- All Attendees -->
+            <div class="max-w-2xl mx-auto bg-gradient-to-r from-hanwha-orange to-orange-500 rounded-3xl p-1 shadow-xl transform hover:scale-[1.02] transition-transform">
+                <div class="bg-white rounded-[22px] p-6 sm:p-8 flex flex-col sm:flex-row items-center justify-center gap-6 relative overflow-hidden">
+                    <div class="absolute -right-10 -top-10 w-40 h-40 bg-orange-50 rounded-full opacity-50"></div>
+                    <div class="w-20 h-20 bg-orange-100 rounded-full flex items-center justify-center relative z-10">
+                        <i class="fas fa-gift text-4xl text-hanwha-orange"></i>
+                    </div>
+                    <div class="text-center sm:text-left relative z-10">
+                        <span class="text-hanwha-orange font-black text-sm tracking-widest mb-1 block">참석자 전원 증정</span>
+                        <h4 class="text-2xl font-bold text-gray-900">고급 글라스 용기 세트</h4>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center text-sm text-gray-400 mt-8 font-medium">
+                <p>* 상기 경품 이미지는 이해를 돕기 위한 것으로 실제와 다를 수 있습니다.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="apply" class="py-24 bg-gray-50 relative">
+        <div class="absolute top-0 left-0 w-full h-64 bg-hanwha-dark transform -skew-y-2 origin-top-left z-0"></div>
+
+        <div class="max-w-2xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="bg-white rounded-3xl shadow-2xl overflow-hidden border border-gray-100">
+                <div class="bg-hanwha-orange p-8 md:p-10 text-center text-white relative overflow-hidden">
+                    <div class="absolute top-0 right-0 w-32 h-32 bg-white/10 rounded-full -mr-10 -mt-10 blur-xl"></div>
+                    <h2 class="text-3xl md:text-4xl font-extrabold mb-3 relative z-10">직무설명회 참가 신청</h2>
+                    <p class="opacity-90 font-medium relative z-10 text-lg">지점장님과 사전 OT 후 신청서를 작성해 주세요.</p>
+                </div>
+                
+                <div class="p-8 md:p-12">
+                    <form id="apply-form" onsubmit="handleFormSubmit(event)">
+                        <div class="space-y-6">
+                            <!-- Name -->
+                            <div>
+                                <label class="block text-sm font-bold text-gray-700 mb-2">이름 <span class="text-hanwha-orange">*</span></label>
+                                <input type="text" id="name" required placeholder="홍길동" class="w-full px-5 py-4 rounded-xl border border-gray-300 focus:ring-2 focus:ring-hanwha-orange focus:border-hanwha-orange transition-colors outline-none bg-gray-50 focus:bg-white text-lg">
+                            </div>
+                            
+                            <!-- Phone -->
+                            <div>
+                                <label class="block text-sm font-bold text-gray-700 mb-2">연락처 <span class="text-hanwha-orange">*</span></label>
+                                <input type="tel" id="phone" required placeholder="010-0000-0000" pattern="[0-9]{3}-[0-9]{3,4}-[0-9]{4}" title="010-0000-0000 형식으로 입력해주세요." class="w-full px-5 py-4 rounded-xl border border-gray-300 focus:ring-2 focus:ring-hanwha-orange focus:border-hanwha-orange transition-colors outline-none bg-gray-50 focus:bg-white text-lg font-mono">
+                            </div>
+
+                            <!-- Branch -->
+                            <div>
+                                <label class="block text-sm font-bold text-gray-700 mb-2">소속 지점 <span class="text-hanwha-orange">*</span></label>
+                                <div class="relative">
+                                    <select id="branch" required class="w-full px-5 py-4 rounded-xl border border-gray-300 focus:ring-2 focus:ring-hanwha-orange focus:border-hanwha-orange transition-colors outline-none bg-gray-50 focus:bg-white appearance-none cursor-pointer text-lg font-medium">
+                                        <option value="" disabled selected>지점을 선택해주세요</option>
+                                        <option value="수원">수원지점</option>
+                                        <option value="인계">인계지점</option>
+                                        <option value="효원">효원지점</option>
+                                        <option value="송탄">송탄지점</option>
+                                        <option value="동탄">동탄지점</option>
+                                        <option value="오산">오산지점</option>
+                                        <option value="광교">광교지점</option>
+                                        <option value="기타">기타</option>
+                                    </select>
+                                    <div class="pointer-events-none absolute inset-y-0 right-0 flex items-center px-5 text-gray-500">
+                                        <i class="fas fa-chevron-down"></i>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- OT Check -->
+                            <div class="bg-orange-50 p-5 rounded-2xl border border-orange-200 mt-8 transition-colors hover:bg-orange-100/50">
+                                <label class="flex items-start cursor-pointer group">
+                                    <div class="flex items-center h-6 mt-0.5">
+                                        <input id="ot_check" type="checkbox" required class="w-6 h-6 text-hanwha-orange border-gray-300 rounded focus:ring-hanwha-orange cursor-pointer">
+                                    </div>
+                                    <div class="ml-4">
+                                        <span class="font-bold text-gray-900 text-base group-hover:text-hanwha-orange transition-colors">지점장 사전 OT를 완료하셨습니까? <span class="text-hanwha-orange">*</span></span>
+                                        <p class="text-gray-600 mt-1.5 text-sm leading-relaxed">본 행사는 소속 지점의 지점장님과 <strong class="text-hanwha-orange">사전 OT 완료 후</strong> 참석이 가능합니다. 미완료 시 참석이 제한될 수 있습니다.</p>
+                                    </div>
+                                </label>
+                            </div>
+
+                            <!-- Privacy Policy -->
+                            <div class="mt-8 pt-6 border-t border-gray-200">
+                                <label class="flex items-start cursor-pointer group">
+                                    <div class="flex items-center h-5 mt-0.5">
+                                        <input id="privacy" type="checkbox" required class="w-5 h-5 text-hanwha-orange border-gray-300 rounded focus:ring-hanwha-orange cursor-pointer">
+                                    </div>
+                                    <div class="ml-3 text-sm">
+                                        <span class="font-bold text-gray-700 group-hover:text-gray-900 transition-colors">개인정보 수집 및 이용 동의 <span class="text-hanwha-orange">*</span></span>
+                                        <div class="text-gray-500 mt-2 bg-gray-50 p-3 rounded-lg text-xs leading-relaxed border border-gray-100">
+                                            • 수집항목: 이름, 연락처, 소속지점<br>
+                                            • 수집목적: 설명회 안내 및 참석 여부 확인, 경품 추첨 진행<br>
+                                            • 보유기간: <strong>행사 종료 후 즉시 파기</strong>
+                                        </div>
+                                    </div>
+                                </label>
+                            </div>
+
+                            <!-- Submit Button -->
+                            <button type="submit" class="w-full bg-hanwha-dark text-white font-black text-xl py-5 rounded-2xl hover:bg-black transition-all duration-300 mt-10 shadow-xl hover:shadow-2xl transform hover:-translate-y-1 flex justify-center items-center gap-2">
+                                <i class="fas fa-paper-plane"></i> 참가 신청 완료하기
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-gray-900 text-gray-400 py-12 border-t border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-center mb-8">
+                <div class="flex items-center gap-2 mb-4 md:mb-0">
+                    <div class="w-8 h-8 bg-gray-700 rounded-full flex items-center justify-center text-white font-bold text-sm">H</div>
+                    <span class="font-bold text-xl text-white tracking-tight">한화손해보험</span>
+                </div>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-8 text-sm">
+                <div>
+                    <h5 class="text-white font-bold mb-3 text-base">행사 문의</h5>
+                    <p class="mb-1">한화손해보험 수원지역단</p>
+                    <p>본 행사는 사전 초청된 인원에 한하여 참석이 가능합니다.</p>
+                </div>
+                <div>
+                    <h5 class="text-white font-bold mb-3 text-base">오시는 길</h5>
+                    <p class="mb-1">포포인츠 바이 쉐라톤 수원 16층</p>
+                    <p>경기도 수원시 팔달구 효원로 307번길 27 (인계동)</p>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 pt-8 flex flex-col md:flex-row justify-between items-center text-xs">
+                <p>&copy; 2026 Hanwha General Insurance Co., Ltd. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Success Modal -->
+    <div id="success-modal" class="fixed inset-0 z-[100] hidden items-center justify-center">
+        <div class="absolute inset-0 bg-black/70 backdrop-blur-sm"></div>
+        <div class="bg-white rounded-3xl p-8 max-w-sm w-full mx-4 relative z-10 transform scale-95 opacity-0 transition-all duration-300 shadow-2xl" id="modal-content">
+            <div class="w-20 h-20 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-6 text-green-500 text-4xl shadow-inner">
+                <i class="fas fa-check"></i>
+            </div>
+            <h3 class="text-3xl font-black text-center text-gray-900 mb-3">신청 완료!</h3>
+            <p class="text-center text-gray-600 mb-8 leading-relaxed text-lg">
+                수원지역단 직무설명회<br>참가 신청이 정상 접수되었습니다.<br>
+                <span class="text-sm text-gray-500 mt-2 block">행사 당일 뵙겠습니다!</span>
+            </p>
+            <button onclick="closeModal()" class="w-full bg-hanwha-orange text-white font-bold text-lg py-4 rounded-xl hover:bg-orange-600 transition-colors shadow-lg">
+                확인
+            </button>
+        </div>
+    </div>
+
+    <script>
+        // Navbar styling on scroll
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 20) {
+                navbar.classList.add('py-0', 'shadow-md', 'bg-white/95', 'backdrop-blur-sm');
+                navbar.classList.remove('bg-white');
+            } else {
+                navbar.classList.remove('py-0', 'shadow-md', 'bg-white/95', 'backdrop-blur-sm');
+                navbar.classList.add('bg-white');
+            }
+        });
+
+        // Mobile Menu Toggle
+        const btn = document.getElementById('mobile-menu-btn');
+        const menu = document.getElementById('mobile-menu');
+
+        btn.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+        });
+
+        // Close mobile menu on link click
+        menu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                menu.classList.add('hidden');
+            });
+        });
+
+        // Countdown Timer Logic (Target: 2026-07-06 11:00:00)
+        function initCountdown() {
+            const targetDate = new Date('2026-07-06T11:00:00').getTime();
+            const countdownEl = document.getElementById('countdown');
+            
+            function update() {
+                const now = new Date().getTime();
+                const distance = targetDate - now;
+
+                if (distance < 0) {
+                    countdownEl.innerHTML = '<div class="text-white font-bold text-2xl bg-white/20 py-4 px-8 rounded-2xl w-full border border-white/30 backdrop-blur-md">설명회가 시작되었습니다.</div>';
+                    return;
+                }
+
+                const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+                const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+                const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+                const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+                const timeUnits = [
+                    { label: '일', value: days },
+                    { label: '시간', value: hours },
+                    { label: '분', value: minutes },
+                    { label: '초', value: seconds }
+                ];
+
+                let html = '';
+                timeUnits.forEach((unit, index) => {
+                    html += `
+                        <div class="flex flex-col items-center">
+                            <div class="w-14 h-14 md:w-16 md:h-16 bg-white/10 rounded-xl flex items-center justify-center backdrop-blur-md border border-white/20 mb-2 shadow-inner">
+                                <span class="text-2xl md:text-3xl font-black text-white">${unit.value.toString().padStart(2, '0')}</span>
+                            </div>
+                            <span class="text-xs text-gray-300 font-bold">${unit.label}</span>
+                        </div>
+                    `;
+                    // Add colon separator except for the last item
+                    if (index < timeUnits.length - 1) {
+                        html += `<div class="text-white/50 text-2xl font-bold mt-3 mx-1">:</div>`;
+                    }
+                });
+
+                countdownEl.innerHTML = html;
+            }
+
+            update();
+            setInterval(update, 1000);
+        }
+
+        // Form Validation and Submission
+        function handleFormSubmit(e) {
+            e.preventDefault();
+            
+            // Phone format formatting logic check
+            const phone = document.getElementById('phone').value;
+            const phoneRegex = /^[0-9]{3}-[0-9]{3,4}-[0-9]{4}$/;
+            if (!phoneRegex.test(phone)) {
+                alert("연락처를 정확한 형식(010-0000-0000)으로 입력해주세요.");
+                return false;
+            }
+
+            // Simulate API Call & Show Success Modal
+            const btn = e.target.querySelector('button[type="submit"]');
+            const originalText = btn.innerHTML;
+            btn.innerHTML = '<i class="fas fa-circle-notch fa-spin"></i> 처리중...';
+            btn.disabled = true;
+            btn.classList.add('opacity-80', 'cursor-not-allowed');
+
+            setTimeout(() => {
+                showModal();
+                btn.innerHTML = originalText;
+                btn.disabled = false;
+                btn.classList.remove('opacity-80', 'cursor-not-allowed');
+                e.target.reset(); // Reset form
+            }, 1000);
+        }
+
+        // Modal Logic
+        const modal = document.getElementById('success-modal');
+        const modalContent = document.getElementById('modal-content');
+
+        function showModal() {
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+            // Trigger animation slightly after display block
+            setTimeout(() => {
+                modalContent.classList.remove('scale-95', 'opacity-0');
+                modalContent.classList.add('scale-100', 'opacity-100');
+            }, 10);
+        }
+
+        function closeModal() {
+            modalContent.classList.remove('scale-100', 'opacity-100');
+            modalContent.classList.add('scale-95', 'opacity-0');
+            
+            setTimeout(() => {
+                modal.classList.add('hidden');
+                modal.classList.remove('flex');
+            }, 300);
+        }
+
+        // Add phone number auto-hyphenation
+        document.getElementById('phone').addEventListener('input', function (e) {
+            let val = this.value.replace(/[^0-9]/g, '');
+            if(val.length > 3 && val.length <= 7){
+                this.value = val.slice(0,3) + "-" + val.slice(3);
+            } else if(val.length > 7){
+                this.value = val.slice(0,3) + "-" + val.slice(3,7) + "-" + val.slice(7, 11);
+            } else {
+                this.value = val;
+            }
+        });
+
+        // Initialize things on load
+        window.addEventListener('DOMContentLoaded', () => {
+            initCountdown();
+        });
+    </script>
+</body>
+</html>
